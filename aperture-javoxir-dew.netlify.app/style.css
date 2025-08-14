@@ -1,0 +1,737 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.aperture
+{
+    overflow: hidden;
+    max-width: 1440px;
+    width: 100%;
+    height: auto;
+    margin: auto;
+    /* border: 1px solid red; */
+}
+.navbar
+{
+    width: 100%;
+    height: 90px;
+    /* padding: 90px 0; */
+    background-color: #181818;
+}
+.navbar img
+{
+    margin-top: 35px;
+    margin-left: 100px;
+}
+.navbar ul 
+{
+    list-style: none;
+    max-width: 800px;
+    width: 100%;
+    float: right;
+    line-height: 90px;
+    margin-right: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    /* border: 1px solid red; */
+}
+.navbar ul li a
+{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 18px;
+}
+.navbar ul li a:hover
+{
+    color: rgba(255, 255, 255, 0.61);
+    /* border-bottom: 1px solid white; */
+}
+.btn1
+{
+    width: 150px;
+    height: 40px;
+    font-weight: 400;
+    font-size: 16px;
+    color: black;
+    background: white;
+    border: none;
+    margin-top: 25px;
+    border-radius: 15px;
+}
+.btn1:hover
+{
+    border: 1px solid white;
+    color: white;
+    background: #181818;
+}
+   /* HEADER-STARTED! */
+.header
+{
+    overflow: hidden;
+    width: 100%;
+    height: 715px;
+    background: url(IMAGE.png) center center no-repeat;
+}
+.header h2
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #C0C0C0;
+    margin-top: 470px;
+}
+.header h1
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 54px;
+    line-height: 59px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.header p 
+{
+    width: 580px;
+    margin-top: 15px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: #C0C0C0;
+    margin-left: 400px;
+}
+.header-navbar ul, .mountain-navbar ul, .card-navbar ul, .flour-navbar ul
+{
+    width: 330px;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    float: right;
+    margin-right: 40px;
+    margin-top: 20px;
+}
+.icon
+{
+    font-size: 20px;
+}
+.header-navbar ul li a, .mountain-navbar ul li a, .card-navbar ul li a, .flour-navbar ul li a
+{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    font-size: 12px;
+    font-family: 'Poppins';
+}
+.header-navbar ul li a:hover, .card-navbar ul li a:hover, .flour-navbar ul li a:hover
+{
+    color: rgba(255, 255, 255, 0.637);
+}
+     /* PHOTOGRAPHY-STARTED! */
+.photography
+{
+    overflow: hidden;
+    width: 100%;
+    background: black;
+    /* border: 1px solid red; */
+    color: white;
+}
+.photography h1
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 42px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 100px;
+}
+.photography h2
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 30px;
+    text-align: center;
+    color: #C0C0C0;
+    margin-top: 10px;
+}
+.cards
+{
+    width: 1180px;
+    height: 1230px;
+    margin-left: 75px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: black;
+    margin-bottom: 100px;
+}
+.card1
+{
+    width: 575px;
+    height: 600px;
+    background: url(IMAGE\ \(2\).png) center center no-repeat;
+}
+.card2
+{
+    width: 575px;
+    height: 600px;
+    background: url(IMAGE\ \(1\).png) center center no-repeat;
+}
+.card3
+{
+    width: 575px;
+    height: 600px;
+    background: url(IMAGE\ \(3\).png) center center no-repeat;
+}
+.card4
+{
+    width: 575px;
+    height: 600px;
+    background: url(IMAGE\ \(4\).png) center center no-repeat;
+}
+.card1 button, .card2 button, .card3 button, .card4 button
+{
+    width: 140px;
+    height: 40px;
+    background-color: white;
+    color: black;
+    font-weight: 400;
+    font-size: 15px;
+    border-radius: 15px;
+    line-height: 30px;
+    margin-left: 30px;
+    border: none;
+}
+.avall
+{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid white;
+    background: #000000;
+    float: left;
+    margin-left: 5px;
+}
+.card1 button:hover, .card2 button:hover, .card3 button:hover, .card4 button:hover
+{
+    color: white;
+    border: 1px solid white;
+    background: none;
+}
+.h11
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    margin-left: 30px;
+    margin-top: 420px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+.p1
+{
+    width: 516px;
+    margin-top: 10px;
+    margin-left: 30px;
+    margin-bottom: 5px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #C0C0C0;
+}
+     /* MOUNTAIN-STARTED! */
+
+.mountain
+{
+    overflow: hidden;
+    width: 100%;
+    height: 600px;
+    background: url(IMAGE\ \(5\).png) center center no-repeat;
+}
+.mountain h3
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    /* float: right; */
+    margin-right: 155px;
+    margin-top: 260px;
+    float: right;
+
+}
+.mountain p 
+{
+    width: 298px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #C0C0C0;
+    float: right;
+    margin-right: -300px;
+    margin-top: 285px;
+}
+.mountain-navbar
+{
+    float: right;
+    margin-right: -350px;
+    margin-top: 525px;
+}
+.mountain-navbar ul li a:hover
+{
+    color: rgba(255, 255, 255, 0.637);
+}
+     /* INFO-STARTED! */
+.info
+{
+    max-width: 100%;
+    width: 100%;
+    height: 540px;
+}
+.cardd
+{
+    max-width: 50%;
+    width: 100%;
+    height: 540px;
+    /* border: 1px solid red; */
+    background: black;
+    float: left;
+    color: white;
+}
+.cardd h6
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #C0C0C0;
+    margin-left: 80px;
+    margin-top: 170px;
+}
+.cardd h5
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 32px;
+    color: #FFFFFF;
+    margin-left: 80px;
+    margin-top: 15px;
+}
+.cardd p 
+{
+    width: 514px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #FFFFFF;
+    margin-left: 80px;
+    margin-top: 15px;
+}
+.cardd button
+{
+    width: 150px;
+    height: 50px;
+    background: white;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-left: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    letter-spacing: 0.4px;
+    color: #000000;
+    border: none;
+}
+.aval
+{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: black;
+    float: left;
+    margin-left: 5px;
+    margin-top: 1px;
+    border: 1px solid white;
+}
+.cardd button:hover
+{
+    background: black;
+    color: white;
+    border: 1px solid white;
+}
+.card
+{
+    max-width: 50%;
+    width: 100%;
+    float: right;
+    height: 540px;
+    background: url(IMAGE\ \(6\).png);
+}
+.card-navbar
+{
+    margin-top: 470px;
+}
+      /* FLOUR-STARTED! */
+.flour
+{
+    overflow: hidden;
+    width: 100%;
+    height: 600px;
+    background: url(IMAGE\ \(7\).png);
+}
+.flour h2
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FFF;
+    margin-top: 260px;
+    margin-bottom: 5px;
+    margin-left: 1000px;
+}
+.flour p 
+{
+    width: 270px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #C0C0C0;
+    margin-left: 1000px;
+}
+.flour-navbar
+{
+    margin-top: 160px;
+}
+      /* LOGO-STARTED! */
+.logo
+{
+    overflow: hidden;
+    width: 100%;
+    height: 500px;
+    background: #000000;
+    text-align: center;
+    color: white;
+}
+.logo h3
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 42px;
+    margin-top: 110px;
+    margin-bottom: 15px;
+}
+.logo h4
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 30px;
+    color: #C0C0C0;
+}
+.images
+{
+    max-width: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    margin-top: 110px;
+}
+.images img:nth-child(1)
+{
+    margin-top: 5px;    
+}
+.images img:nth-child(3)
+{
+    margin-top: 10px;
+}
+.images img:hover
+{
+    transform: scale(110%);
+}
+       /* MOUNTAIN2-STARTED! */
+.mountain2
+{
+    overflow: hidden;
+    width: 100%;
+    height: 600px;
+    background: url(IMAGE\ \(8\).png);
+}
+.mountain2 h3
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-top: 250px;
+    margin-bottom: 5px;
+    margin-left: 1000px;
+}
+.mountain2 h4
+{
+    width: 241px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #C0C0C0;
+    margin-left: 1000px;
+}
+       /* QUESTION-STARTED!  */
+.question
+{
+    overflow: hidden;
+    width: 100%;
+    height: 415px;
+    text-align: center;
+    background: #000000;
+}
+.question h2
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 42px;
+    color: #FFFFFF;
+    margin-top: 100px;
+    margin-bottom: 15px;
+}
+.question h3
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 30px;
+    color: #C0C0C0;
+    margin-bottom: 10px;
+}
+.question button
+{
+width: 150px;
+height: 50px;
+background: white;
+border-radius: 15px;
+margin-top: 20px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 40px;
+letter-spacing: 0.4px;
+color: #000000;
+border: none;
+}
+.question button:hover
+{
+background: black;
+color: white;
+border: 1px solid white;
+}
+        /* PORTFOLIO-STARTED! */
+.portfolio
+{
+    overflow: hidden;
+    width: 100%;
+    height: 650px;
+    background: #000000;
+    color: white;
+    /* border: 1px solid red; */
+}
+.portfolio img 
+{
+    margin-top: 100px;
+    margin-left: 80px;
+    margin-bottom: 10px;
+}
+#p-h2
+{
+    margin-left: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 20px;
+    color: #C0C0C0;
+}
+.inf1
+{
+    width: 182px;
+    height: 150px;
+    /* border: 1px solid red; */
+    float: left;
+    margin-right: 40px;
+    margin-left: 850px;
+    margin-top: -80px;
+}
+.inf2
+{
+    width: 182px;
+    height: 150px;
+    /* border: 1px solid red; */
+    float: left;
+    margin-top: -80px;
+}
+.inf1 h2, .inf2 h2
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #C0C0C0;
+}
+.inf1 h3 a, .inf2 h3 a
+{
+    margin-top: 10px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.inf1 h3 a:hover, .inf2 h3 a:hover
+{
+    color: #C0C0C0;
+    text-decoration: underline 1px solid #C0C0C0;
+}
+.button
+{
+    width: 1180px;
+    height: 130px;
+    margin-top: 120px;
+    margin-left: 80px;
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+}
+.button h3
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-top: 35px;
+    margin-bottom: 20px;
+
+}
+.button h4 
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 20px;
+    color: #C0C0C0;
+}
+.line 
+{
+    width: 420px;
+    height: 50px;
+    border-radius: 12px;
+    background: white;
+    float: right;
+    margin-top: -55px;
+}
+.black-line
+{
+    width: 60px;
+    height: 30px;
+    border-radius: 12px;
+    background: black;
+    margin-top: 10px;
+    float: right;
+    margin-right: 10px;
+}
+#hh3
+{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #C0C0C0;
+    margin-left: 80px;
+    margin-top: 60px;
+}
+.sayts
+{
+    /* border: 1px solid red; */
+    width: 150px;
+    height: 50px;
+    float: right;
+    margin-right: 80px;
+    margin-top: -20px;
+}
+.sayts a
+{
+    text-decoration: none;
+    color: #C0C0C0;
+    font-size: 30px;
+    margin-left: 15px;
+}
+.sayts a:hover
+{
+    color: white;
+}
